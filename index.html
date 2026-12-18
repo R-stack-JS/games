@@ -12,19 +12,29 @@
             color: white;
             padding-top: 50px;
         }
-        .bouton-jeu {
-            display: block;
-            width: 250px;
-            margin: 20px auto;
-            padding: 15px;
-            background-color: #4CAF50;
-            color: white;
-            text-decoration: none;
-            font-size: 20px;
-            border-radius: 8px;
+        /* Conteneur qui aligne les logos de gauche à droite */
+        .conteneur-jeux {
+            display: flex;
+            justify-content: center; /* Centre le groupe horizontalement */
+            align-items: center;
+            gap: 30px; /* Espacement entre chaque logo */
+            flex-wrap: wrap; /* Passe à la ligne sur petit écran */
+            margin-top: 40px;
         }
-        .bouton-jeu:hover {
-            background-color: #45a049;
+        /* Style de chaque lien/logo */
+        .lien-jeu {
+            display: inline-block;
+            transition: transform 0.2s ease; /* Animation fluide au survol */
+        }
+        .lien-jeu:hover {
+            transform: scale(1.1); /* Grossit légèrement quand on passe la souris */
+        }
+        /* Taille uniforme des logos */
+        .lien-jeu img {
+            width: 120px;  /* Largeur du logo (modifiable selon tes goûts) */
+            height: 120px; /* Hauteur du logo */
+            object-fit: contain; /* Garde les proportions sans déformer l'image */
+            border-radius: 15px; /* Coins légèrement arrondis */
         }
     </style>
 </head>
@@ -32,10 +42,23 @@
 
     <h1>Choisissez un jeu</h1>
 
-    <a href="https://r-stack-js.github.io/MC/" class="bouton-jeu">Minecraft</a>
-    <a href="https://r-stack-js.github.io/GD/" class="bouton-jeu">Geometry Dash</a>
-    <a href="https://r-stack-js.github.io/CC/" class="bouton-jeu">Cookie Clicker</a>
-    <a href="https://r-stack-js.github.io/SR/" class="bouton-jeu">Snow Rider</a>
+    <div class="conteneur-jeux">
+        <a href="https://r-stack-js.github.io/MC/" class="lien-jeu" title="Minecraft">
+            <img src="images/minecraft.jpeg" alt="Minecraft">
+        </a>
+        
+        <a href="https://r-stack-js.github.io/GD/" class="lien-jeu" title="Geometry Dash">
+            <img src="images/geometry_dash.jpeg" alt="Geometry Dash">
+        </a>
+        
+        <a href="https://r-stack-js.github.io/CC/" class="lien-jeu" title="Cookie Clicker">
+            <img src="images/cookie_clicker.png" alt="Cookie Clicker">
+        </a>
+        
+        <a href="https://r-stack-js.github.io/SR/" class="lien-jeu" title="Snow Rider">
+            <img src="images/snow_rider.png" alt="Snow Rider">
+        </a>
+    </div>
 
 </body>
 </html>
